@@ -59,10 +59,7 @@ public class WorkTask extends Task {
         if (this == object) { // link
             return true;
         }
-        if (object == null || getClass() != object.getClass()) {
-            return false;
-        }
-        if (!super.equals(object)) { // parent's fields
+        if (!super.equals(object)) { // class check and parent's fields
             return false;
         }
         // already checked that classes are the same, now making compiler aware of its type, just to access fields

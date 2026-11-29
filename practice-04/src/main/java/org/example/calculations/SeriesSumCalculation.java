@@ -50,9 +50,6 @@ public class SeriesSumCalculation extends Calculation {
         if (this == object) {
             return true;
         }
-        if (object == null || getClass() != object.getClass()) {
-            return false;
-        }
         if (!super.equals(object)) {
             return false;
         }

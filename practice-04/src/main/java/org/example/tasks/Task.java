@@ -131,7 +131,8 @@ public abstract class Task {
         if (this == object) {
             return true;
         }
-        if (object == null || getClass() != object.getClass()) {
+        // .getClass() on null in Java throws a NullPointerException
+        if (object == null || getClass() != object.getClass()) { 
             return false;
         }
         Task task = (Task) object;

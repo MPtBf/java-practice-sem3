@@ -56,15 +56,13 @@ public class PersonalTask extends Task {
         if (this == object) {
             return true;
         }
-        if (object == null || getClass() != object.getClass()) {
-            return false;
-        }
         if (!super.equals(object)) {
             return false;
         }
         PersonalTask personalTask = (PersonalTask) object;
+        // == checks for same link; A.equals(B) isnt null-safe; Objects.equals calls equals & null-safe
         return recurring == personalTask.recurring
-                && Objects.equals(category, personalTask.category);
+                && Objects.equals(category, personalTask.category); 
     }
 
     @Override
