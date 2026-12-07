@@ -38,3 +38,6 @@ build/
 
 ### Mac OS ###
 .DS_Store
+kettles.json
+devices.json
+devices-report.txt
