@@ -85,7 +85,7 @@ public class IntList {
         if (values.length == 0) {
             throw new IllegalStateException("cannot get average when empty");
         }
-        int sum = 0;
+        long sum = 0;
         for (int value : values) {
             sum += value;
         }
